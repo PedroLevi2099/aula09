@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Encontro Web no Campus — CSS</title>
+  <link rel="stylesheet" href="texto-display-sombras.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <p class="identificacao">Tecnologias Web · Aula 09</p>
+    <h1>Encontro Web no Campus</h1>
+    <p class="apresentacao">Uma manhã para compartilhar ideias, conhecer projetos e experimentar CSS.</p>
+    <nav aria-label="Seções da página">
+      <a href="#sobre">Sobre o encontro</a>
+      <a href="#programacao">Programação</a>
+      <a href="#laboratorio">Laboratório CSS</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <h2>Sobre o encontro</h2>
+      <p class="resumo">O Encontro Web no Campus reúne estudantes para conversar sobre páginas que acolhem diferentes pessoas, dispositivos e formas de navegar. A programação combina uma abertura sobre padrões Web, uma oficina de CSS e uma mostra de projetos com espaço para trocar experiências.</p>
+      <p>Esta é uma página de estudo de um evento fictício. Consulte a <a href="#programacao">programação completa</a> e use o <a href="#laboratorio">laboratório</a> para comparar as propriedades da aula.</p>
+    </section>
+
+    <section id="programacao">
+      <h2>Programação</h2>
+      <article class="atividade">
+        <span class="selo">Conversa</span>
+        <h3>Abertura: a Web que construímos</h3>
+        <p class="metadados">08h · Auditório · Duração: 45 minutos</p>
+        <p>Uma conversa sobre acessibilidade, padrões Web e o papel de cada pessoa na construção de páginas melhores.</p>
+      </article>
+      <article class="atividade">
+        <span class="selo">Oficina</span>
+        <h3>Tipografia e caixas com CSS</h3>
+        <p class="metadados">09h · Laboratório de informática · Duração: 60 minutos</p>
+        <p>Experimentos com propriedades de texto, comportamento das caixas e sombras para destacar informações com clareza.</p>
+      </article>
+      <article class="atividade">
+        <span class="selo">Mostra</span>
+        <h3>Projetos que aproximam pessoas</h3>
+        <p class="metadados">10h15 · Sala de projetos · Duração: 45 minutos</p>
+        <p>Estudantes apresentam suas páginas e explicam decisões de estrutura, legibilidade e navegação.</p>
+      </article>
+    </section>
+
+    <section id="laboratorio">
+      <h2>Laboratório CSS</h2>
+      <p>Altere uma propriedade por vez, observe o resultado e registre a regra na folha de estilos. As dimensões e bordas de apoio já estão prontas.</p>
+
+      <h3>Espaço entre palavras</h3>
+      <p class="experimento-espacos">Aprender CSS envolve observar, comparar e explicar.</p>
+
+      <h3>Espaços e quebras de linha</h3>
+      <p class="mensagem-pre">Credenciamento    07h30
+Abertura          08h00
+Oficina           09h00</p>
+
+      <h3>Uma sequência longa sem espaços</h3>
+      <p>O código abaixo é uma amostra de teste para verificar as quebras em telas estreitas:</p>
+      <p class="codigo-longo">TWEB2026_ENCONTROWEBNOCAMPUS_OFICINADETIPOGRAFIA_DISPLAY_ESOMBRAS_EXPERIMENTOCOMSEQUENCIALONGASEMESPACOS_ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789</p>
+
+      <h3>Uma linha com reticências</h3>
+      <p class="titulo-curto">Oficina de tipografia, comportamento das caixas e sombras para páginas Web acessíveis</p>
+      <details>
+        <summary>Ler o título completo da amostra</summary>
+        <p>Oficina de tipografia, comportamento das caixas e sombras para páginas Web acessíveis</p>
+      </details>
+
+      <h3>Compare os valores de display</h3>
+      <p>Os três elementos abaixo são spans. Compare as quebras de linha e o efeito das dimensões ao usar block, inline e inline-block.</p>
+      <div class="amostras-display">
+        <span class="amostra-tipo">HTML</span>
+        <span class="amostra-tipo">CSS</span>
+        <span class="amostra-tipo">Web</span>
+      </div>
+
+      <h3>Compare duas formas de ocultar</h3>
+      <p>As amostras A, B e C são descartáveis e não representam informações essenciais. Oculte somente B para comparar o espaço ocupado. Ao concluir os testes, mantenha o estado final indicado no roteiro.</p>
+      <div class="amostras-ocultacao">
+        <span class="peca">A</span>
+        <span class="peca segunda">B</span>
+        <span class="peca">C</span>
+      </div>
+
+      <h3>Sombras de caixa</h3>
+      <div class="sombra-interna">Esta caixa recebe uma sombra interna.</div>
+      <div class="sombra-multipla">Esta caixa combina duas sombras externas.</div>
+      <p>Compare essas caixas com os cartões da programação. As sombras decoram a superfície; observe se o espaço ocupado pelas caixas muda.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Atividade de Tecnologias Web · Texto, display e sombras.</p>
+    <a href="#sobre">Voltar à apresentação do encontro</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,270 @@
+/* ==========================================================
+   BASE DE APOIO (feita por mim, pois o arquivo original
+   não veio com a base). Só dimensões, bordas, margens e foco.
+   Se o seu CSS já tiver a base do professor, use a dele.
+   ========================================================== */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+  color: #17283b;
+  background: #f7f9fc;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+.atividade {
+  margin: 1.25rem 0;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #c5d0dc;
+  border-radius: .5rem;
+}
+
+.selo {
+  padding: .15rem .5rem;
+  background: #dce8f5;
+  border: 1px solid #9db6cf;
+  border-radius: .25rem;
+}
+
+.mensagem-pre,
+.codigo-longo {
+  padding: .75rem;
+  background: #eef2f7;
+  border: 1px solid #c5d0dc;
+}
+
+.titulo-curto {
+  max-width: min(20rem, 100%);
+  padding: .5rem;
+  border: 1px solid #c5d0dc;
+  background: #fff;
+}
+
+.amostra-tipo {
+  width: 8rem;
+  height: 3rem;
+  line-height: 3rem; /* só para centralizar o texto na caixa */
+  text-align: center;
+  background: #dce8f5;
+  border: 2px solid #4a78a8;
+}
+
+.peca {
+  display: inline-block;
+  width: 3rem;
+  height: 3rem;
+  line-height: 3rem;
+  text-align: center;
+  background: #ffe8b3;
+  border: 2px solid #c98f00;
+}
+
+.sombra-interna,
+.sombra-multipla {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #c5d0dc;
+  border-radius: .5rem;
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #1a5fb4;
+  outline-offset: 2px;
+}
+
+footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #c5d0dc;
+}
+
+
+/* ==========================================================
+   Aula 09 - Prática guiada: texto, display e sombras
+   Aluno(a): [SEU NOME AQUI]
+   IMPORTANTE: cole o conteúdo abaixo DEPOIS da base de apoio
+   que já vem no seu arquivo CSS.
+   ========================================================== */
+
+
+/* ---------- Passo 1: família, escala e altura das linhas ---------- */
+
+html {
+  font-size: 100%; /* mantém o tamanho que o usuário configurou no navegador */
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif; /* lista de alternativas, termina com a genérica */
+  font-size: 1rem;
+  line-height: 1.6; /* multiplicador sem unidade */
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.15; /* título com linhas mais próximas */
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.125rem;
+}
+
+.apresentacao {
+  font-size: 1.125rem;
+}
+
+
+/* ---------- Passo 2: peso, estilo e a abreviação font ---------- */
+
+/* Versão final (usa a abreviação font: estilo, peso, tamanho/altura, família) */
+.metadados {
+  font: italic 400 .875rem/1.4 Arial, sans-serif;
+}
+
+
+/* ---------- Passo 3: alinhar e recuar o texto ---------- */
+
+.cabecalho {
+  text-align: center; /* centraliza o conteúdo em linha, não a caixa */
+}
+
+.resumo {
+  text-align: start;
+  text-indent: 1.5em; /* recuo só na primeira linha */
+}
+
+
+/* ---------- Passo 4: letras, palavras e decoração ---------- */
+
+.identificacao {
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.experimento-espacos {
+  word-spacing: .25em;
+}
+
+a {
+  text-decoration: underline; /* o sublinhado ajuda a reconhecer os links */
+}
+
+
+/* ---------- Passo 5: espaços e quebras do código-fonte ---------- */
+
+.mensagem-pre {
+  white-space: pre-wrap; /* preserva espaços e quebras, mas ainda quebra para caber */
+}
+
+
+/* ---------- Passo 6: sequência longa sem espaços ---------- */
+
+.codigo-longo {
+  overflow-wrap: anywhere; /* cria pontos de quebra dentro do código */
+}
+
+
+/* ---------- Passo 7: reticências na amostra limitada ---------- */
+
+.titulo-curto {
+  overflow: hidden;          /* recorta o que passa da caixa */
+  white-space: nowrap;       /* mantém tudo em uma linha */
+  text-overflow: ellipsis;   /* mostra "..." no corte */
+}
+
+
+/* ---------- Passo 8: inline, block e inline-block ---------- */
+
+.amostra-tipo {
+  display: inline-block; /* valor final (testei inline e block no DevTools) */
+}
+
+nav a {
+  display: inline-block;
+  margin: .25rem;
+  padding: .5rem;
+}
+
+.selo {
+  display: inline-block;
+}
+
+
+/* ---------- Passo 9: display none x visibility hidden ---------- */
+
+.segunda {
+  display: none; /* estado final da entrega */
+}
+
+
+/* ---------- Passo 10: sombra de texto e sombra de caixa ---------- */
+
+h1 {
+  text-shadow: 1px 2px 2px rgb(23 40 59 / 16%);
+}
+
+.atividade {
+  box-shadow: 0 4px 12px 0 rgb(23 40 59 / 18%);
+}
+
+
+/* ---------- Passo 11: sombra interna e múltiplas sombras ---------- */
+
+.sombra-interna {
+  box-shadow: inset 0 2px 5px rgb(23 40 59 / 20%);
+}
+
+.sombra-multipla {
+  box-shadow:
+    0 1px 3px rgb(23 40 59 / 16%),
+    0 8px 20px rgb(23 40 59 / 10%);
+}
+
+
+/* ==========================================================
+   DESAFIOS DE APLICAÇÃO
+   ========================================================== */
+
+/* Desafio 1 - Hierarquia
+   Alvo: .metadados (informações auxiliares dos cartões).
+   Intenção: deixar em negrito sem mexer no tamanho, no itálico
+   nem na altura de linha. Usei só font-weight, que muda apenas o
+   peso. Não precisei reescrever o font porque a propriedade
+   específica não redefine as outras. */
+.metadados {
+  font-weight: 700;
+}
+
+/* Desafio 2 - Etiqueta
+   Alvo: apenas .selo (as etiquetas dos cartões), sem atingir parágrafos.
+   Intenção: dar aparência de etiqueta com letras maiúsculas e um
+   espaçamento pequeno, para continuar legível. */
+.selo {
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+
+/* Desafio 3 - Cartão em destaque
+   Alvo: primeiro cartão da programação (seletor de posição da aula 08).
+   Intenção: sombra um pouco mais marcada que a dos outros, mas discreta,
+   sem cobrir o texto nem o cartão seguinte. */
+.atividade:first-of-type {
+  box-shadow: 0 6px 16px 0 rgb(23 40 59 / 24%);
+}
+
+/* Desafio 4 - Decisão justificada (explicação no respostas-aula09.md) */
