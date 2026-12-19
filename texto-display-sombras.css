@@ -1,119 +1,111 @@
-/* ==========================================================
-   BASE DE APOIO (feita por mim, pois o arquivo original
-   não veio com a base). Só dimensões, bordas, margens e foco.
-   Se o seu CSS já tiver a base do professor, use a dele.
-   ========================================================== */
-
-*, *::before, *::after {
+* {
   box-sizing: border-box;
 }
 
 body {
-  max-width: 60rem;
+  max-width: 64rem;
   margin: 0 auto;
   padding: 1rem;
   color: #17283b;
-  background: #f7f9fc;
+  background-color: #f1f5f9;
 }
 
-section {
-  margin-bottom: 2rem;
+.cabecalho,
+section,
+footer {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #94a3b8;
+  background-color: #fff;
+}
+
+.cabecalho {
+  background-color: #e0f2fe;
 }
 
 .atividade {
-  margin: 1.25rem 0;
+  margin: 1rem 0;
   padding: 1rem;
-  background: #fff;
-  border: 1px solid #c5d0dc;
-  border-radius: .5rem;
+  border: 1px solid #94a3b8;
+  background-color: #f8fafc;
 }
 
 .selo {
-  padding: .15rem .5rem;
-  background: #dce8f5;
-  border: 1px solid #9db6cf;
-  border-radius: .25rem;
+  padding: .25rem .5rem;
+  border: 1px solid #0369a1;
+  color: #0c4a6e;
+  background-color: #e0f2fe;
+}
+
+a {
+  color: #174bc7;
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #7c3aed;
+  outline-offset: 3px;
 }
 
 .mensagem-pre,
-.codigo-longo {
+.codigo-longo,
+.titulo-curto {
   padding: .75rem;
-  background: #eef2f7;
-  border: 1px solid #c5d0dc;
+  border: 1px solid #94a3b8;
+  background-color: #f8fafc;
 }
 
 .titulo-curto {
-  max-width: min(20rem, 100%);
-  padding: .5rem;
-  border: 1px solid #c5d0dc;
-  background: #fff;
+  max-width: 20rem;
+}
+
+.amostras-display,
+.amostras-ocultacao {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid #94a3b8;
 }
 
 .amostra-tipo {
   width: 8rem;
   height: 3rem;
-  line-height: 3rem; /* só para centralizar o texto na caixa */
-  text-align: center;
-  background: #dce8f5;
-  border: 2px solid #4a78a8;
+  padding: .5rem;
+  border: 1px solid #0369a1;
+  background-color: #e0f2fe;
 }
 
 .peca {
   display: inline-block;
   width: 3rem;
   height: 3rem;
-  line-height: 3rem;
-  text-align: center;
-  background: #ffe8b3;
-  border: 2px solid #c98f00;
+  margin: .25rem;
+  padding: .5rem;
+  border: 1px solid #0369a1;
+  background-color: #e0f2fe;
 }
 
 .sombra-interna,
 .sombra-multipla {
-  margin: 1rem 0;
+  margin: 1.5rem 0;
   padding: 1rem;
-  background: #fff;
-  border: 1px solid #c5d0dc;
-  border-radius: .5rem;
+  border: 1px solid #94a3b8;
+  background-color: #fff;
 }
-
-a:focus-visible,
-summary:focus-visible {
-  outline: 3px solid #1a5fb4;
-  outline-offset: 2px;
-}
-
-footer {
-  margin-top: 2rem;
-  padding-top: 1rem;
-  border-top: 1px solid #c5d0dc;
-}
-
-
-/* ==========================================================
-   Aula 09 - Prática guiada: texto, display e sombras
-   Aluno(a): [SEU NOME AQUI]
-   IMPORTANTE: cole o conteúdo abaixo DEPOIS da base de apoio
-   que já vem no seu arquivo CSS.
-   ========================================================== */
-
-
-/* ---------- Passo 1: família, escala e altura das linhas ---------- */
 
 html {
-  font-size: 100%; /* mantém o tamanho que o usuário configurou no navegador */
+  font-size: 100%;
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif; /* lista de alternativas, termina com a genérica */
+  font-family: Arial, Helvetica, sans-serif;
   font-size: 1rem;
-  line-height: 1.6; /* multiplicador sem unidade */
+  line-height: 1.6;
 }
 
 h1 {
   font-size: 2rem;
   font-weight: 700;
-  line-height: 1.15; /* título com linhas mais próximas */
+  line-height: 1.15;
 }
 
 h2 {
@@ -128,28 +120,18 @@ h3 {
   font-size: 1.125rem;
 }
 
-
-/* ---------- Passo 2: peso, estilo e a abreviação font ---------- */
-
-/* Versão final (usa a abreviação font: estilo, peso, tamanho/altura, família) */
 .metadados {
   font: italic 400 .875rem/1.4 Arial, sans-serif;
 }
 
-
-/* ---------- Passo 3: alinhar e recuar o texto ---------- */
-
 .cabecalho {
-  text-align: center; /* centraliza o conteúdo em linha, não a caixa */
+  text-align: center;
 }
 
 .resumo {
   text-align: start;
-  text-indent: 1.5em; /* recuo só na primeira linha */
+  text-indent: 1.5em;
 }
-
-
-/* ---------- Passo 4: letras, palavras e decoração ---------- */
 
 .identificacao {
   text-transform: uppercase;
@@ -161,37 +143,25 @@ h3 {
 }
 
 a {
-  text-decoration: underline; /* o sublinhado ajuda a reconhecer os links */
+  text-decoration: underline;
 }
-
-
-/* ---------- Passo 5: espaços e quebras do código-fonte ---------- */
 
 .mensagem-pre {
-  white-space: pre-wrap; /* preserva espaços e quebras, mas ainda quebra para caber */
+  white-space: pre-wrap;
 }
-
-
-/* ---------- Passo 6: sequência longa sem espaços ---------- */
 
 .codigo-longo {
-  overflow-wrap: anywhere; /* cria pontos de quebra dentro do código */
+  overflow-wrap: anywhere;
 }
-
-
-/* ---------- Passo 7: reticências na amostra limitada ---------- */
 
 .titulo-curto {
-  overflow: hidden;          /* recorta o que passa da caixa */
-  white-space: nowrap;       /* mantém tudo em uma linha */
-  text-overflow: ellipsis;   /* mostra "..." no corte */
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }
 
-
-/* ---------- Passo 8: inline, block e inline-block ---------- */
-
 .amostra-tipo {
-  display: inline-block; /* valor final (testei inline e block no DevTools) */
+  display: inline-block;
 }
 
 nav a {
@@ -204,15 +174,9 @@ nav a {
   display: inline-block;
 }
 
-
-/* ---------- Passo 9: display none x visibility hidden ---------- */
-
 .segunda {
-  display: none; /* estado final da entrega */
+  display: none;
 }
-
-
-/* ---------- Passo 10: sombra de texto e sombra de caixa ---------- */
 
 h1 {
   text-shadow: 1px 2px 2px rgb(23 40 59 / 16%);
@@ -221,9 +185,6 @@ h1 {
 .atividade {
   box-shadow: 0 4px 12px 0 rgb(23 40 59 / 18%);
 }
-
-
-/* ---------- Passo 11: sombra interna e múltiplas sombras ---------- */
 
 .sombra-interna {
   box-shadow: inset 0 2px 5px rgb(23 40 59 / 20%);
@@ -235,36 +196,15 @@ h1 {
     0 8px 20px rgb(23 40 59 / 10%);
 }
 
-
-/* ==========================================================
-   DESAFIOS DE APLICAÇÃO
-   ========================================================== */
-
-/* Desafio 1 - Hierarquia
-   Alvo: .metadados (informações auxiliares dos cartões).
-   Intenção: deixar em negrito sem mexer no tamanho, no itálico
-   nem na altura de linha. Usei só font-weight, que muda apenas o
-   peso. Não precisei reescrever o font porque a propriedade
-   específica não redefine as outras. */
 .metadados {
   font-weight: 700;
 }
 
-/* Desafio 2 - Etiqueta
-   Alvo: apenas .selo (as etiquetas dos cartões), sem atingir parágrafos.
-   Intenção: dar aparência de etiqueta com letras maiúsculas e um
-   espaçamento pequeno, para continuar legível. */
 .selo {
   text-transform: uppercase;
   letter-spacing: .05em;
 }
 
-/* Desafio 3 - Cartão em destaque
-   Alvo: primeiro cartão da programação (seletor de posição da aula 08).
-   Intenção: sombra um pouco mais marcada que a dos outros, mas discreta,
-   sem cobrir o texto nem o cartão seguinte. */
 .atividade:first-of-type {
   box-shadow: 0 6px 16px 0 rgb(23 40 59 / 24%);
 }
-
-/* Desafio 4 - Decisão justificada (explicação no respostas-aula09.md) */
